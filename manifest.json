@@ -3,7 +3,8 @@
   "scenes": {
     "水玉": "polka",
     "自然風": "natural",
-    "復古典雅": "vintage"
+    "復古典雅": "vintage",
+    "公主風・橫式": "princess-wide"
   },
   "assets": [
     {
@@ -293,6 +294,126 @@
       "w": 1376,
       "h": 1824,
       "sha256": "173294241447f1938c50f7f6fbf5d15b152b992c40412e0f62bbc403834be7ba"
+    },
+    {
+      "id": "princess-wide-background-day",
+      "scene": "princess-wide",
+      "role": "background",
+      "time": "day",
+      "name": "公主風・橫式-早上-背景",
+      "path": "assets/princess-wide-background-day.webp",
+      "bytes": 257554,
+      "w": 1344,
+      "h": 756,
+      "sha256": "47560f2559dfafa7bffdcd353f0800bf2314831220c9677c7ac80139f9e508cd"
+    },
+    {
+      "id": "princess-wide-middle-day",
+      "scene": "princess-wide",
+      "role": "middle",
+      "time": "day",
+      "name": "公主風・橫式-早上-中景",
+      "path": "assets/princess-wide-middle-day.webp",
+      "bytes": 571782,
+      "w": 1344,
+      "h": 756,
+      "sha256": "4fd4b1917f364693acbc74a3e0c171bdbe2f03cd6af3689096ed190fc4c19fc8"
+    },
+    {
+      "id": "princess-wide-front-day",
+      "scene": "princess-wide",
+      "role": "front",
+      "time": "day",
+      "name": "公主風・橫式-早上-前景",
+      "path": "assets/princess-wide-front-day.webp",
+      "bytes": 601654,
+      "w": 1344,
+      "h": 756,
+      "sha256": "7209b2d7ae7c6a224ca20a0671d6dcddbad1ad4df2f31ea196c965784982878c"
+    },
+    {
+      "id": "princess-wide-background-afternoon",
+      "scene": "princess-wide",
+      "role": "background",
+      "time": "afternoon",
+      "name": "公主風・橫式-下午-背景",
+      "path": "assets/princess-wide-background-afternoon.webp",
+      "bytes": 258106,
+      "w": 1344,
+      "h": 756,
+      "sha256": "d491fa8f0c0be5a59e481aa2d5bfc73fac215b7cd8c7585f01d05eca808b73e1"
+    },
+    {
+      "id": "princess-wide-middle-afternoon",
+      "scene": "princess-wide",
+      "role": "middle",
+      "time": "afternoon",
+      "name": "公主風・橫式-下午-中景",
+      "path": "assets/princess-wide-middle-afternoon.webp",
+      "bytes": 571056,
+      "w": 1344,
+      "h": 756,
+      "sha256": "9b426cd23bd5bd490d7b67115281c3a6a5ca5aac40607d26f0714f4c45d519c4"
+    },
+    {
+      "id": "princess-wide-front-afternoon",
+      "scene": "princess-wide",
+      "role": "front",
+      "time": "afternoon",
+      "name": "公主風・橫式-下午-前景",
+      "path": "assets/princess-wide-front-afternoon.webp",
+      "bytes": 599394,
+      "w": 1344,
+      "h": 756,
+      "sha256": "5ec5597c4a8550b0b08161502851d91dbb098a150764c969f34ecd92f822a35b"
+    },
+    {
+      "id": "princess-wide-background-night",
+      "scene": "princess-wide",
+      "role": "background",
+      "time": "night",
+      "name": "公主風・橫式-晚上-背景",
+      "path": "assets/princess-wide-background-night.webp",
+      "bytes": 262922,
+      "w": 1344,
+      "h": 756,
+      "sha256": "44162f98e7ee5ba84c12b530f787c0b9f573d79f010e0cdb707faa93f12ebc88"
+    },
+    {
+      "id": "princess-wide-middle-night",
+      "scene": "princess-wide",
+      "role": "middle",
+      "time": "night",
+      "name": "公主風・橫式-晚上-中景",
+      "path": "assets/princess-wide-middle-night.webp",
+      "bytes": 530842,
+      "w": 1344,
+      "h": 756,
+      "sha256": "715efa67c9d7aed181612e8f535b240acb0d1af22c3db2db2b35dcefc08bd35a"
+    },
+    {
+      "id": "princess-wide-front-night",
+      "scene": "princess-wide",
+      "role": "front",
+      "time": "night",
+      "name": "公主風・橫式-晚上-前景",
+      "path": "assets/princess-wide-front-night.webp",
+      "bytes": 601604,
+      "w": 1344,
+      "h": 756,
+      "sha256": "10efa62c6cb4d7f0c57600666f35f0c8a897db4712a1c3457c69da324673cd0a"
+    },
+    {
+      "id": "princess-wide-background-full",
+      "scene": "princess-wide",
+      "role": "background",
+      "time": "full",
+      "name": "公主風・橫式-完整場景",
+      "path": "assets/princess-wide-background-full.webp",
+      "bytes": 250948,
+      "w": 1344,
+      "h": 756,
+      "sha256": "db13a06d004c160e3107a74c1fcdd10729449b62ed7d0a4d9f6fc2494d46fbf4"
     }
   ]
 }
